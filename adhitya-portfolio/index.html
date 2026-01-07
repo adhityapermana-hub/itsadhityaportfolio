@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Adhitya Permana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Intro Animation -->
+    <div id="intro">
+        <div class="intro-background"></div>
+        <div class="intro-content">
+            <h1 id="typing-text"></h1>
+            <div class="typing-cursor"></div>
+            <p class="intro-subtitle">Frontend Developer & Student</p>
+        </div>
+    </div>
+
+    <!-- Main Container - Semua konten dalam satu halaman -->
+    <main class="main-container">
+        <!-- Background dengan efek glossy -->
+        <div class="background-overlay"></div>
+        
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <div class="home-content">
+                <div class="text-content animate-on-scroll">
+                    <h2 class="welcome-text">Halo, saya <span class="highlight">Adhitya Permana</span></h2>
+                    <p class="tagline">Pelajar & <span class="highlight">Frontend Developer</span></p>
+                    <p class="description">Saya adalah pelajar kelas 10 yang passionate tentang web development. 
+                    Fokus pada teknologi frontend modern untuk menciptakan pengalaman web yang menarik.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn primary">
+                            <i class="fas fa-code"></i> Lihat Project
+                        </a>
+                        <a href="#contact" class="btn secondary">
+                            <i class="fas fa-envelope"></i> Hubungi Saya
+                        </a>
+                    </div>
+                    
+                    <div class="quick-stats">
+                        <div class="stat">
+                            <span class="number">10+</span>
+                            <span class="label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">5+</span>
+                            <span class="label">Skills</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">3</span>
+                            <span class="label">Sertifikat</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-illustration animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                    <div class="code-display">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="code-title">developer.js</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code><span class="keyword">class</span> <span class="class-name">Adhitya</span> {
+    <span class="keyword">constructor</span>() {
+        <span class="keyword">this</span>.<span class="property">name</span> = <span class="string">"Adhitya Permana"</span>;
+        <span class="keyword">this</span>.<span class="property">role</span> = <span class="string">"Frontend Dev"</span>;
+        <span class="keyword">this</span>.<span class="property">skills</span> = [<span class="string">"React"</span>, <span class="string">"Vue"</span>, <span class="string">"JS"</span>];
+    }
+    
+    <span class="function">code</span>() {
+        <span class="keyword">return</span> <span class="string">"💻 Creating awesome web experiences"</span>;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title animate-on-scroll">Tentang Saya</h2>
+            
+            <div class="about-content">
+                <div class="about-image animate-on-scroll">
+                    <div class="image-container">
+                        <img src="adhitya.jpg" 
+                             alt="Adhitya Permana" class="profile-image">
+                        <div class="image-frame"></div>
+                        <div class="image-glow"></div>
+                    </div>
+                    
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <i class="fas fa-user-graduate"></i>
+                            <div>
+                                <h4>Pelajar</h4>
+                                <p>Kelas 10</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Bogor - Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Interest</h4>
+                                <p>Web Development</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-text animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="about-card">
+                        <h3>Perjalanan Saya</h3>
+                        <p>Perjalanan saya di dunia pemrograman dimulai sejak SMP kelas 9, ketika saya pertama kali membuat website sederhana menggunakan HTML dan CSS. Ketertarikan itu tumbuh menjadi passion yang mendalam.</p>
+                        
+                        <p>Saat ini sebagai pelajar kelas 10, saya fokus mengembangkan skill <strong>Frontend Development</strong> dengan teknologi modern seperti React, Vue.js, dan JavaScript ES6+.</p>
+                        
+                        <p>Saya percaya bahwa dengan teknologi, kita dapat menciptakan solusi yang berdampak positif bagi banyak orang. Goal saya adalah menjadi Full Stack Developer yang dapat membangun aplikasi web dari nol hingga deploy.</p>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>2025-February - Start Learning</h4>
+                                    <p>Mulai belajar HTML, CSS, dan JavaScript dasar</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>2025-Oktober - Frontend Focus</h4>
+                                    <p>Fokus pada React, Vue.js, dan modern CSS</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>2026-Januari - Portfolio Building</h4>
+                                    <p>Membangun project real dan sertifikasi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title animate-on-scroll">Skills & Technologies</h2>
+            <p class="section-subtitle animate-on-scroll">Teknologi yang saya kuasai dalam pengembangan web</p>
+            
+            <div class="skills-grid">
+                <!-- Frontend Skills -->
+                <div class="skill-category animate-on-scroll">
+                    <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>HTML5</h4>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>CSS3</h4>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>JavaScript</h4>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>React.js</h4>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Others -->
+                <div class="skill-category animate-on-scroll" style="animation-delay: 0.1s;">
+                    <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-git-alt"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>Git & GitHub</h4>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-bootstrap"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>Bootstrap</h4>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>Responsive Design</h4>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-paint-brush"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4>UI/UX Design</h4>
+                                    <span class="skill-percent">60%</span>
+                                </div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 605%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects & Certifications Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title animate-on-scroll">Projects & Certifications</h2>
+            <p class="section-subtitle animate-on-scroll">Karya dan pencapaian dalam perjalanan belajar</p>
+            
+            <div class="section-tabs animate-on-scroll">
+                <button class="tab-btn active" data-tab="projects-tab">
+                    <i class="fas fa-laptop-code"></i> Projects
+                </button>
+                <button class="tab-btn" data-tab="certifications-tab">
+                    <i class="fas fa-certificate"></i> Certifications
+                </button>
+            </div>
+            
+            <!-- Projects Tab -->
+            <div id="projects-tab" class="tab-content active">
+                <div class="projects-grid">
+                    <div class="project-card animate-on-scroll">
+                        <div class="project-image">
+                            <img src="project1.png" alt="Weather App">
+                            <div class="project-overlay">
+                                <div class="project-badge">React</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Weather Dashboard</h3>
+                            <p>Aplikasi cuaca modern dengan API integrasi dan UI interaktif menggunakan React.js</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>API</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://wna-outdoorr.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> View</a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-on-scroll" style="animation-delay: 0.1s;">
+                        <div class="project-image">
+                            <img src="project2.png" alt="E-commerce">
+                            <div class="project-overlay">
+                                <div class="project-badge">Vue.js</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-commerce UI</h3>
+                            <p>Antarmuka e-commerce responsif dengan keranjang belanja interaktif menggunakan Vue.js</p>
+                            <div class="project-tech">
+                                <span>Vue.js</span>
+                                <span>Vuex</span>
+                                <span>Sass</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://javacoffeesignature.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> View</a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-on-scroll" style="animation-delay: 0.2s;">
+                        <div class="project-image">
+                            <img src="project3.png" alt="Task Manager">
+                            <div class="project-overlay">
+                                <div class="project-badge">JavaScript</div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager App</h3>
+                            <p>Aplikasi manajemen tugas dengan drag & drop dan penyimpanan lokal menggunakan vanilla JS</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>LocalStorage</span>
+                                <span>CSS Grid</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://warungdimujie.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> View</a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications Tab -->
+            <div id="certifications-tab" class="tab-content">
+                <div class="certifications-grid">
+                    <div class="certification-card animate-on-scroll">
+                        <div class="certification-header">
+                            <div class="cert-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h3>Introduction to Financial Literacy</h3>
+                                <p class="cert-org">Dicoding Indonesia</p>
+                                <span class="cert-date">Desember 2025</span>
+                            </div>
+                        </div>
+                        <div class="certification-body">
+                            <p>Sertifikasi penguasaan HTML, CSS, JavaScript modern, dan framework frontend</p>
+                            <div class="cert-skills">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="sertifikattt.PNG" class="cert-link">
+                                Lihat Sertifikat <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="certification-card animate-on-scroll" style="animation-delay: 0.1s;">
+                        <div class="certification-header">
+                            <div class="cert-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h3>React Developer</h3>
+                                <p class="cert-org">FreeCodeCamp</p>
+                                <span class="cert-date">Mei 2023</span>
+                            </div>
+                        </div>
+                        <div class="certification-body">
+                            <p>Sertifikasi pengembangan aplikasi web dengan React, Hooks, dan React Router</p>
+                            <div class="cert-skills">
+                                <span>React</span>
+                                <span>Hooks</span>
+                                <span>React Router</span>
+                            </div>
+                            <a href="sertifikat1.jpg" class="cert-link">
+                                Lihat Sertifikat <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="certification-card animate-on-scroll" style="animation-delay: 0.2s;">
+                        <div class="certification-header">
+                            <div class="cert-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h3>JavaScript Algorithms</h3>
+                                <p class="cert-org">Google Developers</p>
+                                <span class="cert-date">Maret 2023</span>
+                            </div>
+                        </div>
+                        <div class="certification-body">
+                            <p>Sertifikasi algoritma JavaScript dan struktur data untuk pengembangan web</p>
+                            <div class="cert-skills">
+                                <span>Algorithms</span>
+                                <span>Data Structures</span>
+                                <span>ES6+</span>
+                            </div>
+                            <a href="#" class="cert-link">
+                                Lihat Sertifikat <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title animate-on-scroll">Contact Me</h2>
+            <p class="section-subtitle animate-on-scroll">Kirim pesan atau hubungi saya melalui media sosial</p>
+            
+            <div class="contact-container">
+                <div class="contact-form animate-on-scroll">
+                    <form id="message-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message..." required></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="info-section">
+                        <h3><i class="fas fa-envelope"></i> Email</h3>
+                        <p>permanaadhitya750@gmail.com</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fab fa-github"></i> GitHub</h3>
+                        <p>github.com/adhityapermana-huba</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3><i class="fab fa-whatsapp"></i> Whatsapp</h3>
+                        <p>+62 881-0259-75007</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/adhityapermana-hub" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://ww.tiktok.com/adhityaprmnaaa" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/adityaprmna-ptra" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/62881025975007" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <div class="messages-container">
+                        <h3>Recent Messages</h3>
+                        <div id="messages-list" class="messages-list">
+                            <!-- Messages will be loaded here -->
+                            <div class="empty-message">No messages yet. Be the first to send a message!</div>
+                        </div>
+                        <button id="clear-messages" class="clear-btn">
+                            <i class="fas fa-trash-alt"></i> Clear Messages
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Navigation -->
+    <nav class="floating-nav">
+        <a href="#home" class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span class="nav-text">Home</span>
+        </a>
+        <a href="#about" class="nav-item">
+            <i class="fas fa-user"></i>
+            <span class="nav-text">About</span>
+        </a>
+        <a href="#skills" class="nav-item">
+            <i class="fas fa-code"></i>
+            <span class="nav-text">Skills</span>
+        </a>
+        <a href="#projects" class="nav-item">
+            <i class="fas fa-laptop-code"></i>
+            <span class="nav-text">Projects</span>
+        </a>
+        <a href="#contact" class="nav-item">
+            <i class="fas fa-envelope"></i>
+            <span class="nav-text">Contact</span>
+        </a>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Adhitya Permana</h3>
+                <p>Frontend Developer & Student</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://github.com/adhityapermana-hub"><i class="fab fa-github"></i></a>
+                <a href="https://ww.tiktok.com/adhityaprmnaaa"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/adityaprmna-ptra"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/62881025975007"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Adhitya Permana. All rights reserved.</p>
+            <p class="made-with">Made with <i class="fas fa-heart"></i> and <i class="fas fa-code"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
